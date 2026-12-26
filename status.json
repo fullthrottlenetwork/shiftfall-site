@@ -1,6 +1,6 @@
 {
  "updated": "December 26, 2026",
- "now": "Filming the first cinematic trailer inside the game",
+ "now": "New build is ready and playing well. Next up: a better looking giant wave for VESPER FREIGHT",
  "road": [
   {
    "n": "Core game",
@@ -60,6 +60,14 @@
   }
  ],
  "log": [
+  [
+   "Dec 26",
+   "RIFTRUN works start to finish: bots steal the core and get it home on both maps"
+  ],
+  [
+   "Dec 26",
+   "The first cinematic trailer is finished"
+  ],
   [
    "Dec 26",
    "This page is live, and it updates as the game gets built"
