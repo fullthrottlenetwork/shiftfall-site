@@ -1,6 +1,6 @@
 {
  "updated": "December 26, 2026",
- "now": "Finishing a new build and filming the first cinematic trailer",
+ "now": "Filming the first cinematic trailer inside the game",
  "road": [
   {
    "n": "Core game",
@@ -60,6 +60,10 @@
   }
  ],
  "log": [
+  [
+   "Dec 26",
+   "This page is live, and it updates as the game gets built"
+  ],
   [
    "Dec 26",
    "The game has a name: SHIFTFALL. New logo, emblem and title screen"
