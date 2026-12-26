@@ -1,0 +1,135 @@
+{
+ "updated": "December 26, 2026",
+ "now": "Finishing a new build and filming the first cinematic trailer",
+ "road": [
+  {
+   "n": "Core game",
+   "d": 8,
+   "w": 0,
+   "t": 8,
+   "s": "Movement, shooting, controllers, weapons, grenades, kill cam"
+  },
+  {
+   "n": "The moving maps",
+   "d": 5,
+   "w": 1,
+   "t": 6,
+   "s": "Both maps are playable. The ship's look is still being worked on"
+  },
+  {
+   "n": "Bots",
+   "d": 3,
+   "w": 1,
+   "t": 5,
+   "s": "They see, hear and hunt you. RIFTRUN tactics are being tuned"
+  },
+  {
+   "n": "Ranks",
+   "d": 2,
+   "w": 1,
+   "t": 4,
+   "s": "Seven tiers and deranking are in. Ranked against real players comes with online"
+  },
+  {
+   "n": "Modes",
+   "d": 1,
+   "w": 1,
+   "t": 5,
+   "s": "AFTERSHOCK and RIFTRUN playable, three more to build"
+  },
+  {
+   "n": "Look and sound",
+   "d": 3,
+   "w": 2,
+   "t": 8,
+   "s": "New brand is in. Next: more operators, smoke, dust and debris"
+  },
+  {
+   "n": "Online",
+   "d": 3,
+   "w": 0,
+   "t": 7,
+   "s": "Works on a local network. Servers, matchmaking and voice chat are next"
+  },
+  {
+   "n": "Release",
+   "d": 0,
+   "w": 0,
+   "t": 3,
+   "s": "Download, playtests, store pages"
+  }
+ ],
+ "log": [
+  [
+   "Dec 26",
+   "The game has a name: SHIFTFALL. New logo, emblem and title screen"
+  ],
+  [
+   "Dec 26",
+   "New ranks, EXILE to SHIFTBORN, and playing badly gets you deranked"
+  ],
+  [
+   "Dec 26",
+   "VEIL smoke dome added. The ARC grenade now locks your arms and fires your gun"
+  ],
+  [
+   "Dec 26",
+   "VESPER FREIGHT got wider, with more lanes and cover. Waves are rarer and more realistic"
+  ],
+  [
+   "Dec 26",
+   "VESPER FREIGHT is in the game: a cargo ship with moving cranes and a wave that clears the deck"
+  ],
+  [
+   "Dec 25",
+   "KESTREL CITY first playable, with bots, controllers and moving streets"
+  ]
+ ],
+ "fid": [
+  {
+   "n": "Characters",
+   "v": 42,
+   "d": "Rebuilt soldiers are in. Next: six more looks, cloth and faces"
+  },
+  {
+   "n": "Animation",
+   "v": 38,
+   "d": "Movement in eight directions, both hands on the gun, reloads"
+  },
+  {
+   "n": "World and buildings",
+   "v": 38,
+   "d": "Rust, deck machinery and more cover are in. Needs props, ground clutter, interiors"
+  },
+  {
+   "n": "Lighting and weather",
+   "v": 40,
+   "d": "Reflections, rain, lightning. Needs haze, light shafts, richer color"
+  },
+  {
+   "n": "Weapons",
+   "v": 30,
+   "d": "Our own sniper and rocket launcher are in. The rifle is next"
+  },
+  {
+   "n": "Effects",
+   "v": 40,
+   "d": "ARC lightning, VEIL dome, simulated waves. Needs smoke, dust, debris"
+  },
+  {
+   "n": "HUD and menus",
+   "v": 60,
+   "d": "SHIFTFALL title and menus are in"
+  },
+  {
+   "n": "Sound",
+   "v": 46,
+   "d": "Storm, sirens, music and every weapon"
+  },
+  {
+   "n": "Performance",
+   "v": 42,
+   "d": "Playable now. Making it much faster is a priority"
+  }
+ ]
+}
