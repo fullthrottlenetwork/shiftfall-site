@@ -1,6 +1,6 @@
 {
- "updated": "December 26, 2026",
- "now": "New build is ready and playing well. Next up: a better looking giant wave for VESPER FREIGHT",
+ "updated": "December 27, 2026",
+ "now": "All five modes are playable. Being built next: a new kill cam, and new characters",
  "road": [
   {
    "n": "Core game",
@@ -32,17 +32,17 @@
   },
   {
    "n": "Modes",
-   "d": 1,
+   "d": 4,
    "w": 1,
    "t": 5,
-   "s": "AFTERSHOCK and RIFTRUN playable, three more to build"
+   "s": "All five play start to finish. RIFTRUN bots still need work on the ship"
   },
   {
    "n": "Look and sound",
-   "d": 3,
+   "d": 4,
    "w": 2,
    "t": 8,
-   "s": "New brand is in. Next: more operators, smoke, dust and debris"
+   "s": "New menu, HUD and trailer are in. New characters are being modelled"
   },
   {
    "n": "Online",
@@ -60,6 +60,18 @@
   }
  ],
  "log": [
+  [
+   "Dec 27",
+   "SURGE, COLLAPSE and FREEFALL are in the game, with bots in every mode"
+  ],
+  [
+   "Dec 27",
+   "New menu and HUD, a vote for the next map, and a team screen before every match"
+  ],
+  [
+   "Dec 27",
+   "The SURGE zone is a moving hologram that never settles"
+  ],
   [
    "Dec 26",
    "RIFTRUN works start to finish: bots steal the core and get it home on both maps"
@@ -101,7 +113,7 @@
   {
    "n": "Characters",
    "v": 42,
-   "d": "Rebuilt soldiers are in. Next: six more looks, cloth and faces"
+   "d": "A new main character and more operators are being modelled"
   },
   {
    "n": "Animation",
@@ -125,22 +137,22 @@
   },
   {
    "n": "Effects",
-   "v": 40,
-   "d": "ARC lightning, VEIL dome, simulated waves. Needs smoke, dust, debris"
+   "v": 46,
+   "d": "ARC lightning, VEIL, a rolling wave and the SURGE hologram. Needs dust and debris"
   },
   {
    "n": "HUD and menus",
-   "v": 60,
-   "d": "SHIFTFALL title and menus are in"
+   "v": 74,
+   "d": "New menu, HUD, map vote and team screen are in. A new kill cam is next"
   },
   {
    "n": "Sound",
-   "v": 46,
-   "d": "Storm, sirens, music and every weapon"
+   "v": 50,
+   "d": "Storm, sirens, music, every weapon and an announcer"
   },
   {
    "n": "Performance",
-   "v": 42,
+   "v": 44,
    "d": "Playable now. Making it much faster is a priority"
   }
  ]
