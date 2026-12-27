@@ -1,6 +1,6 @@
 {
  "updated": "December 27, 2026",
- "now": "All five modes are playable. Being built next: a new kill cam, and new characters",
+ "now": "Four new operators are in the game. Being built next: new weapons, new weapon walls and bigger storms",
  "road": [
   {
    "n": "Core game",
@@ -62,6 +62,18 @@
  "log": [
   [
    "Dec 27",
+   "The first four operators are in: PARALLAX, MERIDIAN, FISSURE and CALDERA"
+  ],
+  [
+   "Dec 27",
+   "New ARC grenade, a VEIL you cannot see through, a new kill feed and pause menu"
+  ],
+  [
+   "Dec 27",
+   "On VESPER FREIGHT, a lowered container now crushes whoever is under it"
+  ],
+  [
+   "Dec 27",
    "SURGE, COLLAPSE and FREEFALL are in the game, with bots in every mode"
   ],
   [
@@ -103,17 +115,13 @@
   [
    "Dec 26",
    "VESPER FREIGHT is in the game: a cargo ship with moving cranes and a wave that clears the deck"
-  ],
-  [
-   "Dec 25",
-   "KESTREL CITY first playable, with bots, controllers and moving streets"
   ]
  ],
  "fid": [
   {
    "n": "Characters",
-   "v": 42,
-   "d": "A new main character and more operators are being modelled"
+   "v": 62,
+   "d": "Four operators are in the game, two per faction"
   },
   {
    "n": "Animation",
@@ -133,17 +141,17 @@
   {
    "n": "Weapons",
    "v": 30,
-   "d": "Our own sniper and rocket launcher are in. The rifle is next"
+   "d": "New models for every weapon are done and go in next"
   },
   {
    "n": "Effects",
-   "v": 46,
-   "d": "ARC lightning, VEIL, a rolling wave and the SURGE hologram. Needs dust and debris"
+   "v": 58,
+   "d": "New ARC, VEIL, SURGE zone and wave are in. Bigger storms are next"
   },
   {
    "n": "HUD and menus",
-   "v": 74,
-   "d": "New menu, HUD, map vote and team screen are in. A new kill cam is next"
+   "v": 80,
+   "d": "New kill feed, pause menu, map vote and team screen are in"
   },
   {
    "n": "Sound",
