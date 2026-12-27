@@ -1,6 +1,6 @@
 {
  "updated": "December 27, 2026",
- "now": "FROSTLINE, the third map, is written and passes its layout checks. Next it gets built into the game",
+ "now": "FROSTLINE, the third map, is playable. Next: its full look, faster CINEMATIC graphics and a melee weapon for each side",
  "road": [
   {
    "n": "Core game",
@@ -14,7 +14,7 @@
    "d": 5,
    "w": 2,
    "t": 7,
-   "s": "Two maps are playable. FROSTLINE, an arctic research station, is being built"
+   "s": "Three maps are playable. FROSTLINE still needs its full look and sound"
   },
   {
    "n": "Bots",
@@ -62,11 +62,7 @@
  "log": [
   [
    "Dec 27",
-   "FROSTLINE: three moving layouts, buildings to enter, a tunnel under the ice, snow and blizzards are written"
-  ],
-  [
-   "Dec 27",
-   "FROSTLINE designed: an arctic research station that shifts every 25 seconds"
+   "FROSTLINE is playable: bots fight on it while the station shifts every 25 seconds"
   ],
   [
    "Dec 27",
