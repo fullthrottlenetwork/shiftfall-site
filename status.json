@@ -1,6 +1,6 @@
 {
  "updated": "December 27, 2026",
- "now": "New weapons, weapon walls and a bigger storm are in the game. Being designed next: FROSTLINE, the third map",
+ "now": "FROSTLINE, the third map, is written and passes its layout checks. Next it gets built into the game",
  "road": [
   {
    "n": "Core game",
@@ -14,7 +14,7 @@
    "d": 5,
    "w": 2,
    "t": 7,
-   "s": "Two maps are playable. FROSTLINE, an arctic research station, is being designed"
+   "s": "Two maps are playable. FROSTLINE, an arctic research station, is being built"
   },
   {
    "n": "Bots",
@@ -60,6 +60,14 @@
   }
  ],
  "log": [
+  [
+   "Dec 27",
+   "FROSTLINE: three moving layouts, buildings to enter, a tunnel under the ice, snow and blizzards are written"
+  ],
+  [
+   "Dec 27",
+   "FROSTLINE designed: an arctic research station that shifts every 25 seconds"
+  ],
   [
    "Dec 27",
    "New rifle, sidearm, sniper, launcher and grenades, each in its side's colors"
@@ -152,13 +160,13 @@
   },
   {
    "n": "Weapons",
-   "v": 30,
-   "d": "New models for every weapon are done and go in next"
+   "v": 55,
+   "d": "New models for every weapon and grenade are in the game, in both factions' colors"
   },
   {
    "n": "Effects",
    "v": 58,
-   "d": "New ARC, VEIL, SURGE zone and wave are in. Bigger storms are next"
+   "d": "New ARC, VEIL, SURGE zone, wave and storm are in"
   },
   {
    "n": "HUD and menus",
