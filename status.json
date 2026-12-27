@@ -1,6 +1,6 @@
 {
  "updated": "December 27, 2026",
- "now": "Four new operators are in the game. Being built next: new weapons, new weapon walls and bigger storms",
+ "now": "New weapons, weapon walls and a bigger storm are in the game. Being designed next: FROSTLINE, the third map",
  "road": [
   {
    "n": "Core game",
@@ -12,9 +12,9 @@
   {
    "n": "The moving maps",
    "d": 5,
-   "w": 1,
-   "t": 6,
-   "s": "Both maps are playable. The ship's look is still being worked on"
+   "w": 2,
+   "t": 7,
+   "s": "Two maps are playable. FROSTLINE, an arctic research station, is being designed"
   },
   {
    "n": "Bots",
@@ -42,7 +42,7 @@
    "d": 4,
    "w": 2,
    "t": 8,
-   "s": "New menu, HUD and trailer are in. New characters are being modelled"
+   "s": "New weapons, storm, menu, HUD and trailer are in. More operators are next"
   },
   {
    "n": "Online",
@@ -60,6 +60,18 @@
   }
  ],
  "log": [
+  [
+   "Dec 27",
+   "New rifle, sidearm, sniper, launcher and grenades, each in its side's colors"
+  ],
+  [
+   "Dec 27",
+   "A bigger storm: heavier rain, lightning that lights the clouds, new thunder"
+  ],
+  [
+   "Dec 27",
+   "Out for the round in COLLAPSE? You can now watch your teammates"
+  ],
   [
    "Dec 27",
    "The first four operators are in: PARALLAX, MERIDIAN, FISSURE and CALDERA"
