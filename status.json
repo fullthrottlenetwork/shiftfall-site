@@ -1,6 +1,6 @@
 {
- "updated": "December 28, 2026, 8:38 PM",
- "now": "The next build is being put together: real streets, DLSS, voice chat settings and full graphics menus",
+ "updated": "December 28, 2026, 8:44 PM",
+ "now": "Everything for the next build is made: real streets, DLSS, voice chat settings and full graphics menus. Building it is next",
  "road": [
   {
    "n": "Core game",
@@ -218,7 +218,7 @@
   "next": {
    "name": "Next build",
    "state": "being built",
-   "note": "Tonight, once everything below is in and tested",
+   "note": "Everything below is made. It gets built and tested next",
    "items": [
     [
      "Real streets in KESTREL CITY: worn asphalt, tire marks, crosswalks, curbs and sidewalks",
@@ -238,23 +238,23 @@
     ],
     [
      "NVIDIA DLSS 4.5 for higher frame rates on RTX cards",
-     "working"
+     "made"
     ],
     [
      "GRAPHICS page: every quality setting, plus a frame rate to aim for",
-     "working"
+     "made"
     ],
     [
      "CAMERA page: field of view, camera distance, shoulder, shake, crosshair",
-     "working"
+     "made"
     ],
     [
      "DISPLAY page: window, resolution, FPS limit, V-Sync",
-     "working"
+     "made"
     ],
     [
      "VOICE page: on or off, mute everyone, microphone, headset, volumes and a mic test",
-     "working"
+     "made"
     ]
    ]
   }
