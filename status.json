@@ -1,5 +1,5 @@
 {
- "updated": "December 29, 2026, 1:26 PM",
+ "updated": "December 29, 2026, 1:27 PM",
  "now": "The 1:25 PM build is playable. The next build, Neo City, is ready to start as soon as the PC is free",
  "road": [
   {
@@ -247,7 +247,7 @@
   },
   "next": {
    "name": "Neo City",
-   "state": "making",
+   "state": "planned",
    "note": "The city gets its real skyline, its own brands and traffic that isn't all one car",
    "items": [
     [
