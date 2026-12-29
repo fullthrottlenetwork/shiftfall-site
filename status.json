@@ -1,6 +1,6 @@
 {
- "updated": "December 28, 2026, 9:41 PM",
- "now": "Building VERTEX, the fourth map, into the game",
+ "updated": "December 28, 2026, 10:04 PM",
+ "now": "Playing VERTEX for the first time and tuning it",
  "road": [
   {
    "n": "Core game",
@@ -60,6 +60,11 @@
   }
  ],
  "log": [
+  [
+   "Dec 28",
+   "VERTEX is in the game: a station in orbit over Earth that moves while you fight",
+   "2026-12-28T22:05:00-05:00"
+  ],
   [
    "Dec 28",
    "A new build is being made right now with VERTEX and rebuilt climbing",
@@ -159,10 +164,6 @@
   [
    "Dec 28",
    "New light on every map. Shadows on the snow are blue now instead of black"
-  ],
-  [
-   "Dec 28",
-   "New main menu: the logo breaks apart and slams back together like the maps do"
   ]
  ],
  "fid": [
@@ -214,69 +215,86 @@
  ],
  "build": {
   "latest": {
-   "name": "Dec 28, 9:36 PM",
-   "state": "playable",
-   "note": "All tests passed. With NVIDIA DLSS 4.5, CINEMATIC runs 53 to 61 fps at 3440x1440 on an RTX 3060, up from 42 to 52",
-   "at": "2026-12-28T21:36:00-05:00",
+   "name": "Dec 28, 10:05 PM",
+   "state": "testing",
+   "note": "Fastest build so far. CINEMATIC at 3440x1440 on an RTX 3060: KESTREL CITY 67 fps, VESPER FREIGHT 72, FROSTLINE 88, VERTEX 99. VERTEX is a first version and still being tested",
+   "at": "2026-12-28T22:05:00-05:00",
    "items": [
-    "Real streets in KESTREL CITY: worn asphalt, tire marks, crosswalks, curbs and sidewalks",
-    "Storm drains and manholes with steam rising out of them",
-    "Gutters and downspouts pouring rain off the buildings",
-    "New light, haze and storm sky for KESTREL CITY",
-    "NVIDIA DLSS 4.5 for higher frame rates on RTX cards",
-    "GRAPHICS page: every quality setting, plus a frame rate to aim for",
-    "CAMERA page: field of view, camera distance, shoulder, shake, crosshair",
-    "DISPLAY page: window, resolution, FPS limit, V-Sync",
-    "VOICE page: on or off, mute everyone, microphone, headset, volumes and a mic test"
+    "VERTEX: the fourth map, a station in orbit over Earth, playable for the first time",
+    "Climbing rebuilt: hands grab the real ledge, pull up, step over",
+    "A faster DLSS setting for RTX 20 and 30 cards",
+    "KESTREL CITY: darker storm sky with less gray haze",
+    "Thicker steam out of the drains"
    ]
   },
   "next": {
-   "name": "Building now",
-   "state": "building",
-   "note": "Started 9:39 PM. It compiled, and VERTEX is going in. Tests, pictures and the speed test come next",
+   "name": "Next build",
+   "state": "planned",
+   "note": "Being made now",
    "items": [
     [
-     "VERTEX: the fourth map, a station in orbit over Earth, playable for the first time",
+     "VERTEX: softer sun on the white walls and a blacker sky",
      "made"
     ],
     [
-     "Climbing rebuilt: hands grab the real ledge, pull up, step over",
-     "made"
+     "Changes to VERTEX after playing it",
+     "working"
     ],
     [
-     "A faster DLSS setting for RTX 20 and 30 cards",
-     "made"
+     "Bots find their way better while VERTEX is moving",
+     "working"
     ],
     [
-     "KESTREL CITY: darker storm sky with less gray haze",
-     "made"
-    ],
-    [
-     "Thicker steam out of the drains",
-     "made"
+     "Realistic ground and light for VESPER FREIGHT and FROSTLINE",
+     "working"
     ]
    ]
   }
  },
  "pics": [
   {
+   "f": "n_vx_home.jpg",
+   "c": "VERTEX: the bridge to the core, high over Earth",
+   "at": "2026-12-28T22:05:00-05:00"
+  },
+  {
+   "f": "n_vx_wide.jpg",
+   "c": "VERTEX: the whole station from above",
+   "at": "2026-12-28T22:05:00-05:00"
+  },
+  {
+   "f": "n_vx_works.jpg",
+   "c": "VERTEX: fighting around the core",
+   "at": "2026-12-28T22:05:00-05:00"
+  },
+  {
+   "f": "n_vx_layout.jpg",
+   "c": "VERTEX: one of its moving layouts",
+   "at": "2026-12-28T22:05:00-05:00"
+  },
+  {
+   "f": "n_climb.jpg",
+   "c": "New climbing: hands on the ledge, foot up, stand",
+   "at": "2026-12-28T22:05:00-05:00"
+  },
+  {
+   "f": "n_drain.jpg",
+   "c": "KESTREL CITY: steam rising from a storm drain",
+   "at": "2026-12-28T22:05:00-05:00"
+  },
+  {
+   "f": "n_street2.jpg",
+   "c": "KESTREL CITY: darker storm sky over the main street",
+   "at": "2026-12-28T22:05:00-05:00"
+  },
+  {
    "f": "n_cross.jpg",
    "c": "KESTREL CITY: worn crosswalk and wet street",
    "at": "2026-12-28T21:36:00-05:00"
   },
   {
-   "f": "n_drain.jpg",
-   "c": "KESTREL CITY: rain puddles around a storm drain",
-   "at": "2026-12-28T21:36:00-05:00"
-  },
-  {
    "f": "n_lot.jpg",
    "c": "KESTREL CITY: cracked lot by the stairs",
-   "at": "2026-12-28T21:36:00-05:00"
-  },
-  {
-   "f": "n_street2.jpg",
-   "c": "KESTREL CITY: looking down the main street",
    "at": "2026-12-28T21:36:00-05:00"
   },
   {
@@ -288,26 +306,6 @@
    "f": "n_voice.jpg",
    "c": "New VOICE CHAT page with a mic test",
    "at": "2026-12-28T21:36:00-05:00"
-  },
-  {
-   "f": "n_aurora.jpg",
-   "c": "FROSTLINE: northern lights over the ice wall",
-   "at": "2026-12-28T19:46:00-05:00"
-  },
-  {
-   "f": "n_base.jpg",
-   "c": "FROSTLINE from the rooftops",
-   "at": "2026-12-28T19:46:00-05:00"
-  },
-  {
-   "f": "n_street.jpg",
-   "c": "KESTREL CITY. These streets get replaced in the next build",
-   "at": "2026-12-28T19:46:00-05:00"
-  },
-  {
-   "f": "n_deck.jpg",
-   "c": "VESPER FREIGHT: wet decks below",
-   "at": "2026-12-28T19:46:00-05:00"
   }
  ]
 }
