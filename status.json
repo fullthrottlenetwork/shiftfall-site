@@ -1,6 +1,6 @@
 {
- "updated": "December 29, 2026, 1:27 PM",
- "now": "The 1:25 PM build is playable. The next build, Neo City, is ready to start as soon as the PC is free",
+ "updated": "December 29, 2026, 2:56 PM",
+ "now": "The Neo City skyline and new cars are in KESTREL CITY. Sign, plant and crash fixes are next",
  "road": [
   {
    "n": "Core game",
@@ -60,6 +60,11 @@
   }
  ],
  "log": [
+  [
+   "Dec 29",
+   "New build is playable: the Neo City skyline, six different cars and flying traffic",
+   "2026-12-29T14:46:00-05:00"
+  ],
   [
    "Dec 29",
    "New build is playable: KESTREL METRO POLICE cars with working lights",
@@ -167,10 +172,6 @@
   [
    "Dec 28",
    "COLLAPSE has the FAULT RIG: carry the laptop, plant it, and defend it while the ground cracks open"
-  ],
-  [
-   "Dec 28",
-   "Real snowy mountains and a heavier blizzard on FROSTLINE. Softer rain and storm skies on the other two maps"
   ]
  ],
  "fid": [
@@ -222,74 +223,68 @@
  ],
  "build": {
   "latest": {
-   "name": "Dec 29, 1:25 PM",
+   "name": "Dec 29, 2:46 PM",
    "state": "playable",
-   "at": "2026-12-29T13:25:00-05:00",
-   "note": "All KESTREL CITY tests passed. Speed was not measured properly this time because the PC was busy with other programs, so it will be measured again. Last clean reading, 11:41 AM build at 3440x1440 on an RTX 3060: SMOOTH 78 to 84 fps, BALANCED 48, CINEMATIC 44. The traffic in this build still shares the police car's body; the different models come next",
+   "at": "2026-12-29T14:46:00-05:00",
+   "note": "All KESTREL CITY tests passed. The graphics driver crashed at the start of the speed check, so there are no speed numbers for this build. A fix is written for the next one. Last clean reading, 11:41 AM build at 3440x1440 on an RTX 3060: SMOOTH 78 to 84 fps, BALANCED 48, CINEMATIC 44. Known issues: the VESPER and KESTREL CITY roof signs are not placed correctly, and one poster in the train is blank",
    "items": [
+    "The Neo City skyline: real towers around the map, with lit rooms",
+    "Six different car models: cab, concept, wedge, rusty, burnt-out and flying. The police model is police only",
+    "Flying cars crossing the sky",
+    "A detailed KESTREL METRO train",
+    "KESTREL CITY names on the big city signs",
+    "Food stands, vending machines and street kiosks",
     "KESTREL METRO POLICE cars, with red and blue lights that flash across the wet street",
     "Burnt-out wrecks beside the fallen tower",
     "Rain standing in beads on car paint",
-    "Feet that step when you turn on the spot",
     "The whole fallen tower, both ends of it",
     "Darker, moodier night light",
     "Fire that smolders, with embers and rolling smoke",
     "Fire alarms still flashing and sounding inside the tower",
     "In CINEMATIC, standing in the smoke went from 16 to 36 fps",
-    "The pharmacy has its own sign",
-    "KESTREL CITY rebuilt from the ground up: metro, street, second floors and rooftops, with the city going on all around it",
-    "The fallen tower lies in the main street. Fight through it, over it or round it",
-    "A recovery crane whose walkway swings to a different rooftop when the city shifts",
-    "Bots that pick their own routes and change them every life",
-    "A train through the metro. Stay off the track",
-    "VERTEX: the fix that lets it shift again"
+    "The pharmacy has its own sign"
    ]
   },
   "next": {
-   "name": "Neo City",
+   "name": "City fixes and sound",
    "state": "planned",
-   "note": "The city gets its real skyline, its own brands and traffic that isn't all one car",
+   "note": "Written, not in the game yet",
    "items": [
-    [
-     "Six different futuristic cars: KESTREL CAB taxi, concept car, wedge, rusty racer, police and wrecks",
-     "made"
-    ],
-    [
-     "Hover cars flying over the avenues",
-     "made"
-    ],
-    [
-     "Eight Neo City towers with lit windows",
-     "made"
-    ],
-    [
-     "VESPER FREIGHT's headquarters, with its name on the roof",
-     "made"
-    ],
-    [
-     "KESTREL CITY signs, screens and metro boards",
-     "made"
-    ],
-    [
-     "Vending machines, info kiosks, food stands and shops",
-     "made"
-    ],
-    [
-     "The KESTREL METRO train",
-     "made"
-    ],
-    [
-     "New cyberpunk sounds for the city and weapons",
-     "planned"
-    ],
-    [
-     "Detailed sci-fi interiors",
-     "planned"
-    ]
+    "VESPER and KESTREL CITY signs standing on their roofs",
+    "Real leaves in the street planters",
+    "The new KESTREL CITY city sound, and signs that crackle",
+    "A fix for the graphics driver crash, then a proper speed check",
+    "The blank train poster fixed",
+    "After that: detailed rooms inside the buildings"
    ]
   }
  },
  "pics": [
+  {
+   "f": "n_kd_cab.jpg",
+   "c": "KESTREL CITY, in the game: a KESTREL CAB outside the pharmacy",
+   "at": "2026-12-29T14:46:00-05:00"
+  },
+  {
+   "f": "n_kd_sky.jpg",
+   "c": "KESTREL CITY, in the game: the new towers, with flying cars",
+   "at": "2026-12-29T14:46:00-05:00"
+  },
+  {
+   "f": "n_kd_street.jpg",
+   "c": "KESTREL CITY, in the game: the main street",
+   "at": "2026-12-29T14:46:00-05:00"
+  },
+  {
+   "f": "n_kd_burnt.jpg",
+   "c": "KESTREL CITY, in the game: a burnt-out wreck and the police car",
+   "at": "2026-12-29T14:46:00-05:00"
+  },
+  {
+   "f": "n_kd_roof.jpg",
+   "c": "KESTREL CITY, in the game: the skyline from the rooftops",
+   "at": "2026-12-29T14:46:00-05:00"
+  },
   {
    "f": "n_kc_police.jpg",
    "c": "KESTREL CITY, in the game: KESTREL METRO POLICE at the fallen tower",
@@ -303,16 +298,6 @@
   {
    "f": "n_kc_street.jpg",
    "c": "KESTREL CITY, in the game: the main street",
-   "at": "2026-12-29T13:30:00-05:00"
-  },
-  {
-   "f": "n_kp_cars.jpg",
-   "c": "Coming next (preview render, not in the game yet): the new cars",
-   "at": "2026-12-29T13:30:00-05:00"
-  },
-  {
-   "f": "n_kp_signs.jpg",
-   "c": "Coming next (sign art, not in the game yet): KESTREL CITY and VESPER FREIGHT",
    "at": "2026-12-29T13:30:00-05:00"
   },
   {
@@ -338,11 +323,6 @@
   {
    "f": "n_kc_lobby.jpg",
    "c": "KESTREL CITY, in the game: the hotel lobby",
-   "at": "2026-12-29T11:45:00-05:00"
-  },
-  {
-   "f": "n_kc_roof.jpg",
-   "c": "KESTREL CITY, in the game: from the rooftops",
    "at": "2026-12-29T11:45:00-05:00"
   },
   {
