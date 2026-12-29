@@ -1,6 +1,6 @@
 {
- "updated": "December 28, 2026, 9:37 PM",
- "now": "Getting VERTEX, the fourth map, into the game",
+ "updated": "December 28, 2026, 9:41 PM",
+ "now": "Building VERTEX, the fourth map, into the game",
  "road": [
   {
    "n": "Core game",
@@ -60,6 +60,11 @@
   }
  ],
  "log": [
+  [
+   "Dec 28",
+   "A new build is being made right now with VERTEX and rebuilt climbing",
+   "2026-12-28T21:39:00-05:00"
+  ],
   [
    "Dec 28",
    "Coming next: VERTEX, a map in orbit over Earth",
@@ -158,10 +163,6 @@
   [
    "Dec 28",
    "New main menu: the logo breaks apart and slams back together like the maps do"
-  ],
-  [
-   "Dec 28",
-   "Station morgue, frozen walls and real mountains added to FROSTLINE"
   ]
  ],
  "fid": [
@@ -230,9 +231,9 @@
    ]
   },
   "next": {
-   "name": "Next build",
-   "state": "planned",
-   "note": "Packed and ready to start",
+   "name": "Building now",
+   "state": "building",
+   "note": "Started 9:39 PM. It compiled, and VERTEX is going in. Tests, pictures and the speed test come next",
    "items": [
     [
      "VERTEX: the fourth map, a station in orbit over Earth, playable for the first time",
