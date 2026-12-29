@@ -250,12 +250,30 @@
    "state": "planned",
    "note": "Written, not in the game yet",
    "items": [
-    "VESPER and KESTREL CITY signs standing on their roofs",
-    "Real leaves in the street planters",
-    "The new KESTREL CITY city sound, and signs that crackle",
-    "A fix for the graphics driver crash, then a proper speed check",
-    "The blank train poster fixed",
-    "After that: detailed rooms inside the buildings"
+    [
+     "VESPER and KESTREL CITY signs standing on their roofs",
+     "made"
+    ],
+    [
+     "Real leaves in the street planters",
+     "made"
+    ],
+    [
+     "The new KESTREL CITY city sound, and signs that crackle",
+     "made"
+    ],
+    [
+     "A fix for the graphics driver crash, then a proper speed check",
+     "made"
+    ],
+    [
+     "The blank train poster fixed",
+     "made"
+    ],
+    [
+     "After that: detailed rooms inside the buildings",
+     "planned"
+    ]
    ]
   }
  },
