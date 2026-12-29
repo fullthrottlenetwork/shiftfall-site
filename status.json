@@ -1,6 +1,6 @@
 {
- "updated": "December 28, 2026, 8:44 PM",
- "now": "Everything for the next build is made: real streets, DLSS, voice chat settings and full graphics menus. Building it is next",
+ "updated": "December 28, 2026, 9:07 PM",
+ "now": "Building now: real streets for KESTREL CITY, DLSS 4.5, voice chat settings and full graphics menus",
  "road": [
   {
    "n": "Core game",
@@ -60,6 +60,11 @@
   }
  ],
  "log": [
+  [
+   "Dec 28",
+   "A new build is being made right now with real streets, DLSS and full settings menus",
+   "2026-12-28T21:06:00-05:00"
+  ],
   [
    "Dec 28",
    "A faster build is out: SMOOTH mode now runs about 90 to 104 frames per second on all three maps",
@@ -216,9 +221,9 @@
    ]
   },
   "next": {
-   "name": "Next build",
-   "state": "being built",
-   "note": "Everything below is made. It gets built and tested next",
+   "name": "Building now",
+   "state": "building",
+   "note": "Started 9:04 PM. It compiled, and the new art is going in. Tests, pictures and the speed test come next",
    "items": [
     [
      "Real streets in KESTREL CITY: worn asphalt, tire marks, crosswalks, curbs and sidewalks",
