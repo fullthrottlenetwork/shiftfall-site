@@ -1,6 +1,6 @@
 {
- "updated": "December 28, 2026, 9:07 PM",
- "now": "Building now: real streets for KESTREL CITY, DLSS 4.5, voice chat settings and full graphics menus",
+ "updated": "December 28, 2026, 9:37 PM",
+ "now": "Getting VERTEX, the fourth map, into the game",
  "road": [
   {
    "n": "Core game",
@@ -60,6 +60,16 @@
   }
  ],
  "log": [
+  [
+   "Dec 28",
+   "Coming next: VERTEX, a map in orbit over Earth",
+   "2026-12-28T21:36:00-05:00"
+  ],
+  [
+   "Dec 28",
+   "New build is playable: real streets, DLSS 4.5, and new camera, display, graphics and voice settings",
+   "2026-12-28T21:36:00-05:00"
+  ],
   [
    "Dec 28",
    "A new build is being made right now with real streets, DLSS and full settings menus",
@@ -152,10 +162,6 @@
   [
    "Dec 28",
    "Station morgue, frozen walls and real mountains added to FROSTLINE"
-  ],
-  [
-   "Dec 28",
-   "Koldera Labs runs on red emergency lamps when its lights die"
   ]
  ],
  "fid": [
@@ -207,64 +213,81 @@
  ],
  "build": {
   "latest": {
-   "name": "Dec 28, 7:29 PM",
+   "name": "Dec 28, 9:36 PM",
    "state": "playable",
-   "note": "All tests passed. SMOOTH now runs about 90 to 104 fps at 3440x1440 on an RTX 3060",
-   "at": "2026-12-28T19:29:00-05:00",
+   "note": "All tests passed. With NVIDIA DLSS 4.5, CINEMATIC runs 53 to 61 fps at 3440x1440 on an RTX 3060, up from 42 to 52",
+   "at": "2026-12-28T21:36:00-05:00",
    "items": [
-    "AUDIO page: separate sliders for guns, explosions, world, players, announcer, music and menu sounds",
-    "COLLAPSE shows both teams under the score, and who is out",
-    "A heavy new gun butt hit",
-    "Bots aim down sights at closer range and shoot higher. They beat the old bots 22 to 18",
-    "SMOOTH mode is faster: KESTREL CITY 104 fps, VESPER FREIGHT 92 to 101, FROSTLINE 90 to 99",
-    "The FAULT RIG explosion plays out before the win message"
+    "Real streets in KESTREL CITY: worn asphalt, tire marks, crosswalks, curbs and sidewalks",
+    "Storm drains and manholes with steam rising out of them",
+    "Gutters and downspouts pouring rain off the buildings",
+    "New light, haze and storm sky for KESTREL CITY",
+    "NVIDIA DLSS 4.5 for higher frame rates on RTX cards",
+    "GRAPHICS page: every quality setting, plus a frame rate to aim for",
+    "CAMERA page: field of view, camera distance, shoulder, shake, crosshair",
+    "DISPLAY page: window, resolution, FPS limit, V-Sync",
+    "VOICE page: on or off, mute everyone, microphone, headset, volumes and a mic test"
    ]
   },
   "next": {
-   "name": "Building now",
-   "state": "building",
-   "note": "Started 9:04 PM. It compiled, and the new art is going in. Tests, pictures and the speed test come next",
+   "name": "Next build",
+   "state": "planned",
+   "note": "Packed and ready to start",
    "items": [
     [
-     "Real streets in KESTREL CITY: worn asphalt, tire marks, crosswalks, curbs and sidewalks",
+     "VERTEX: the fourth map, a station in orbit over Earth, playable for the first time",
      "made"
     ],
     [
-     "Storm drains and manholes with steam rising out of them",
+     "Climbing rebuilt: hands grab the real ledge, pull up, step over",
      "made"
     ],
     [
-     "Gutters and downspouts pouring rain off the buildings",
+     "A faster DLSS setting for RTX 20 and 30 cards",
      "made"
     ],
     [
-     "New light, haze and storm sky for KESTREL CITY",
+     "KESTREL CITY: darker storm sky with less gray haze",
      "made"
     ],
     [
-     "NVIDIA DLSS 4.5 for higher frame rates on RTX cards",
-     "made"
-    ],
-    [
-     "GRAPHICS page: every quality setting, plus a frame rate to aim for",
-     "made"
-    ],
-    [
-     "CAMERA page: field of view, camera distance, shoulder, shake, crosshair",
-     "made"
-    ],
-    [
-     "DISPLAY page: window, resolution, FPS limit, V-Sync",
-     "made"
-    ],
-    [
-     "VOICE page: on or off, mute everyone, microphone, headset, volumes and a mic test",
+     "Thicker steam out of the drains",
      "made"
     ]
    ]
   }
  },
  "pics": [
+  {
+   "f": "n_cross.jpg",
+   "c": "KESTREL CITY: worn crosswalk and wet street",
+   "at": "2026-12-28T21:36:00-05:00"
+  },
+  {
+   "f": "n_drain.jpg",
+   "c": "KESTREL CITY: rain puddles around a storm drain",
+   "at": "2026-12-28T21:36:00-05:00"
+  },
+  {
+   "f": "n_lot.jpg",
+   "c": "KESTREL CITY: cracked lot by the stairs",
+   "at": "2026-12-28T21:36:00-05:00"
+  },
+  {
+   "f": "n_street2.jpg",
+   "c": "KESTREL CITY: looking down the main street",
+   "at": "2026-12-28T21:36:00-05:00"
+  },
+  {
+   "f": "n_graphics.jpg",
+   "c": "New GRAPHICS page with NVIDIA DLSS",
+   "at": "2026-12-28T21:36:00-05:00"
+  },
+  {
+   "f": "n_voice.jpg",
+   "c": "New VOICE CHAT page with a mic test",
+   "at": "2026-12-28T21:36:00-05:00"
+  },
   {
    "f": "n_aurora.jpg",
    "c": "FROSTLINE: northern lights over the ice wall",
@@ -283,16 +306,6 @@
   {
    "f": "n_deck.jpg",
    "c": "VESPER FREIGHT: wet decks below",
-   "at": "2026-12-28T19:46:00-05:00"
-  },
-  {
-   "f": "n_ship.jpg",
-   "c": "VESPER FREIGHT at dusk",
-   "at": "2026-12-28T19:46:00-05:00"
-  },
-  {
-   "f": "n_fall.jpg",
-   "c": "THE SHIFTFALL tearing up KESTREL CITY",
    "at": "2026-12-28T19:46:00-05:00"
   }
  ]
