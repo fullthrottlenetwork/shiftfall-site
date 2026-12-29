@@ -1,6 +1,6 @@
 {
- "updated": "December 28, 2026, 11:36 PM",
- "now": "KESTREL CITY is being rebuilt from the ground up. The new layout and its art are done, and it is about to go into the game",
+ "updated": "December 29, 2026, 5:02 AM",
+ "now": "KESTREL CITY is being rebuilt from the ground up. The fallen tower now lies in the main street, and the map is about to go into the game",
  "road": [
   {
    "n": "Core game",
@@ -60,6 +60,11 @@
   }
  ],
  "log": [
+  [
+   "Dec 29",
+   "KESTREL CITY: the fallen tower now lies smashed into the main street, and you can fight through it",
+   "2026-12-29T05:05:00-05:00"
+  ],
   [
    "Dec 28",
    "KESTREL CITY is being rebuilt from the ground up, with four levels and buildings you can fight through",
@@ -162,10 +167,6 @@
   [
    "Dec 28",
    "Blizzards hide the far side of the map now, not the fight in front of you"
-  ],
-  [
-   "Dec 28",
-   "New trailer finished, filmed in the game on all three maps"
   ]
  ],
  "fid": [
@@ -237,15 +238,19 @@
    "note": "Ready to build. One map at a time from here on: this one gets everything until it feels right",
    "items": [
     [
+     "The fallen tower now lies in the main street, sunk into a torn-up road. Fight through it, over it or round it",
+     "made"
+    ],
+    [
+     "A recovery crane whose walkway swings to a different rooftop when the city shifts",
+     "made"
+    ],
+    [
      "KESTREL CITY rebuilt from the ground up: metro, street, second floors and rooftops",
      "made"
     ],
     [
      "Noodle bar, arcade, night market, hotel, garage, clinic, shops and newsstand, each with its own look inside and out",
-     "made"
-    ],
-    [
-     "A fallen tower that swings between three rooftops when the city shifts",
      "made"
     ],
     [
@@ -269,13 +274,18 @@
  },
  "pics": [
   {
-   "f": "n_kc_noodle.jpg",
-   "c": "The new KESTREL CITY, preview: the noodle bar",
-   "at": "2026-12-28T23:36:00-05:00"
+   "f": "n_kc_tower.jpg",
+   "c": "The new KESTREL CITY, preview: the tower that came down in the street",
+   "at": "2026-12-29T05:05:00-05:00"
   },
   {
-   "f": "n_kc_tower.jpg",
-   "c": "The new KESTREL CITY, preview: the fallen tower over the main street",
+   "f": "n_kc_wreck.jpg",
+   "c": "The new KESTREL CITY, preview: the wreck and the broken road from above",
+   "at": "2026-12-29T05:05:00-05:00"
+  },
+  {
+   "f": "n_kc_noodle.jpg",
+   "c": "The new KESTREL CITY, preview: the noodle bar",
    "at": "2026-12-28T23:36:00-05:00"
   },
   {
@@ -316,11 +326,6 @@
   {
    "f": "n_drain.jpg",
    "c": "KESTREL CITY: steam rising from a storm drain",
-   "at": "2026-12-28T22:05:00-05:00"
-  },
-  {
-   "f": "n_street2.jpg",
-   "c": "KESTREL CITY: darker storm sky over the main street",
    "at": "2026-12-28T22:05:00-05:00"
   }
  ]
