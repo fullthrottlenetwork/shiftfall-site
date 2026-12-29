@@ -1,5 +1,5 @@
 {
- "updated": "December 28, 2026, 7:47 PM",
+ "updated": "December 28, 2026, 8:38 PM",
  "now": "The next build is being put together: real streets, DLSS, voice chat settings and full graphics menus",
  "road": [
   {
@@ -60,6 +60,11 @@
   }
  ],
  "log": [
+  [
+   "Dec 28",
+   "A faster build is out: SMOOTH mode now runs about 90 to 104 frames per second on all three maps",
+   "2026-12-28T20:40:00-05:00"
+  ],
   [
    "Dec 28",
    "New AUDIO page: a slider for every kind of sound",
@@ -198,15 +203,15 @@
  "build": {
   "latest": {
    "name": "Dec 28, 7:29 PM",
-   "state": "testing",
-   "note": "All game tests passed. Its speed test is finishing now",
+   "state": "playable",
+   "note": "All tests passed. SMOOTH now runs about 90 to 104 fps at 3440x1440 on an RTX 3060",
    "at": "2026-12-28T19:29:00-05:00",
    "items": [
     "AUDIO page: separate sliders for guns, explosions, world, players, announcer, music and menu sounds",
     "COLLAPSE shows both teams under the score, and who is out",
     "A heavy new gun butt hit",
     "Bots aim down sights at closer range and shoot higher. They beat the old bots 22 to 18",
-    "SMOOTH mode runs lighter",
+    "SMOOTH mode is faster: KESTREL CITY 104 fps, VESPER FREIGHT 92 to 101, FROSTLINE 90 to 99",
     "The FAULT RIG explosion plays out before the win message"
    ]
   },
