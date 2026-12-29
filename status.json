@@ -1,6 +1,6 @@
 {
- "updated": "December 29, 2026, 2:56 PM",
- "now": "The Neo City skyline and new cars are in KESTREL CITY. Sign, plant and crash fixes are next",
+ "updated": "December 29, 2026, 4:05 PM",
+ "now": "The new arcade is in KESTREL CITY. The auto shop and the clinic are next",
  "road": [
   {
    "n": "Core game",
@@ -60,6 +60,16 @@
   }
  ],
  "log": [
+  [
+   "Dec 29",
+   "New build is playable: a full arcade, a noodle kiosk and real street plants",
+   "2026-12-29T16:06:00-05:00"
+  ],
+  [
+   "Dec 29",
+   "Coming next: KESTREL AUTO and RIFT CLINIC, both with real interiors",
+   "2026-12-29T16:06:00-05:00"
+  ],
   [
    "Dec 29",
    "New build is playable: the Neo City skyline, six different cars and flying traffic",
@@ -164,14 +174,6 @@
   [
    "Dec 28",
    "COLLAPSE: 15 seconds to defuse, wiping the other team wins the round, and the FAULT RIG now brings the site down when it goes off"
-  ],
-  [
-   "Dec 28",
-   "Smaller, softer snowflakes on FROSTLINE, so you can tell it is snowing and still see the fight"
-  ],
-  [
-   "Dec 28",
-   "COLLAPSE has the FAULT RIG: carry the laptop, plant it, and defend it while the ground cracks open"
   ]
  ],
  "fid": [
@@ -223,11 +225,17 @@
  ],
  "build": {
   "latest": {
-   "name": "Dec 29, 2:46 PM",
+   "name": "Dec 29, 4:06 PM",
    "state": "playable",
-   "at": "2026-12-29T14:46:00-05:00",
-   "note": "All KESTREL CITY tests passed. The graphics driver crashed at the start of the speed check, so there are no speed numbers for this build. A fix is written for the next one. Last clean reading, 11:41 AM build at 3440x1440 on an RTX 3060: SMOOTH 78 to 84 fps, BALANCED 48, CINEMATIC 44. Known issues: the VESPER and KESTREL CITY roof signs are not placed correctly, and one poster in the train is blank",
+   "at": "2026-12-29T16:06:00-05:00",
+   "note": "All KESTREL CITY tests passed. This build's speed check was not valid: VESPER FREIGHT, which did not change, also ran at less than half its usual speed, so something else on the PC was using the graphics card. Last clean reading, 3:30 PM build at 3440x1440 on an RTX 3060: SMOOTH 113 fps, BALANCED 62, CINEMATIC 54. Known issue: the VESPER and KESTREL CITY roof signs still float beside their towers",
    "items": [
+    "The arcade, rebuilt: 26 cabinets, claw machines, a prize counter, a blacklight carpet and a space mural",
+    "The arcade's neon flickers when the city shifts",
+    "A noodle kiosk by the hotel you can fight behind",
+    "A KESTREL FUEL pump by the garage",
+    "Real plants in the street planters",
+    "New KESTREL CITY city sound, and signs that crackle",
     "The Neo City skyline: real towers around the map, with lit rooms",
     "Six different car models: cab, concept, wedge, rusty, burnt-out and flying. The police model is police only",
     "Flying cars crossing the sky",
@@ -236,42 +244,32 @@
     "Food stands, vending machines and street kiosks",
     "KESTREL METRO POLICE cars, with red and blue lights that flash across the wet street",
     "Burnt-out wrecks beside the fallen tower",
-    "Rain standing in beads on car paint",
-    "The whole fallen tower, both ends of it",
-    "Darker, moodier night light",
-    "Fire that smolders, with embers and rolling smoke",
-    "Fire alarms still flashing and sounding inside the tower",
-    "In CINEMATIC, standing in the smoke went from 16 to 36 fps",
-    "The pharmacy has its own sign"
+    "Rain standing in beads on car paint"
    ]
   },
   "next": {
-   "name": "City fixes and sound",
+   "name": "KESTREL AUTO and RIFT CLINIC",
    "state": "planned",
-   "note": "Written, not in the game yet",
+   "note": "Built, not in the game yet",
    "items": [
     [
-     "VESPER and KESTREL CITY signs standing on their roofs",
+     "The garage becomes KESTREL AUTO: a car up on a lift you can walk under, an engine, tools, tires and barrels",
      "made"
     ],
     [
-     "Real leaves in the street planters",
+     "RIFT CLINIC: a body scanner, a bed, a computer station, a front desk and waiting seats",
      "made"
     ],
     [
-     "The new KESTREL CITY city sound, and signs that crackle",
+     "Roof signs standing on their towers",
      "made"
     ],
     [
-     "A fix for the graphics driver crash, then a proper speed check",
-     "made"
+     "A clean speed check with the arcade in it",
+     "planned"
     ],
     [
-     "The blank train poster fixed",
-     "made"
-    ],
-    [
-     "After that: detailed rooms inside the buildings",
+     "The hotel lobby",
      "planned"
     ]
    ]
@@ -279,9 +277,39 @@
  },
  "pics": [
   {
+   "f": "n_ke_arcade.jpg",
+   "c": "KESTREL CITY, in the game: the new arcade",
+   "at": "2026-12-29T16:06:00-05:00"
+  },
+  {
+   "f": "n_ke_claw.jpg",
+   "c": "KESTREL CITY, in the game: claw machines full of toys",
+   "at": "2026-12-29T16:06:00-05:00"
+  },
+  {
+   "f": "n_ke_prize.jpg",
+   "c": "KESTREL CITY, in the game: the prize counter",
+   "at": "2026-12-29T16:06:00-05:00"
+  },
+  {
+   "f": "n_ke_noodles.jpg",
+   "c": "KESTREL CITY, in the game: the noodle kiosk by the hotel",
+   "at": "2026-12-29T16:06:00-05:00"
+  },
+  {
+   "f": "n_kf_clinic.jpg",
+   "c": "Coming next (preview, not in the game yet): RIFT CLINIC",
+   "at": "2026-12-29T16:06:00-05:00"
+  },
+  {
+   "f": "n_kf_shop.jpg",
+   "c": "Coming next (preview, not in the game yet): KESTREL AUTO, the repair shop",
+   "at": "2026-12-29T16:06:00-05:00"
+  },
+  {
    "f": "n_kd_cab.jpg",
-   "c": "KESTREL CITY, in the game: a KESTREL CAB outside the pharmacy",
-   "at": "2026-12-29T14:46:00-05:00"
+   "c": "KESTREL CITY, in the game: a KESTREL CAB, with real plants on the street",
+   "at": "2026-12-29T16:06:00-05:00"
   },
   {
    "f": "n_kd_sky.jpg",
@@ -342,11 +370,6 @@
    "f": "n_kc_lobby.jpg",
    "c": "KESTREL CITY, in the game: the hotel lobby",
    "at": "2026-12-29T11:45:00-05:00"
-  },
-  {
-   "f": "n_kc_arcade.jpg",
-   "c": "KESTREL CITY, in the game: the arcade",
-   "at": "2026-12-29T11:10:00-05:00"
   },
   {
    "f": "n_kc_market.jpg",
